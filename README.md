@@ -17,11 +17,14 @@
 
 - `sd_snm_iptv.m3u` —— 最终播放清单，可直接用 VLC 打开，或在 IPTV 软件中通过网络地址导入。
 
-## 网络导入地址（上传到 GitHub 后替换成你自己的 raw 链接）
+## 网络导入地址
 
 ```
-https://raw.githubusercontent.com/<你的用户名>/<仓库名>/main/sd_snm_iptv.m3u
+https://raw.githubusercontent.com/lymlc2008/sd-iptv/main/sd_snm_iptv.m3u
 ```
+
+国内若 raw 域名较慢，可加加速前缀：
+`https://gh-proxy.com/https://raw.githubusercontent.com/lymlc2008/sd-iptv/main/sd_snm_iptv.m3u`
 
 ## 使用说明
 
