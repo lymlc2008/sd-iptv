@@ -1,0 +1,15 @@
+{
+  "spider": "",
+  "lives": [
+    {
+      "name": "直播",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/lymlc2008/sd-iptv@main/iptv.m3u",
+      "playertype": 1
+    }
+  ],
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "categories": []
+}
