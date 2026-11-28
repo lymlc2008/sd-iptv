@@ -39,7 +39,7 @@
         ]
       },
       {
-        "name": "山东文旅 8M1080",
+        "name": "山东文旅 8M1080 备线",
         "urls": [
           "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8"
         ]
@@ -129,7 +129,7 @@
         ]
       },
       {
-        "name": "兰陵综合 8M1080",
+        "name": "兰陵综合 8M1080 备线",
         "urls": [
           "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001095/index.m3u8"
         ]
@@ -695,7 +695,7 @@
         ]
       },
       {
-        "name": "山东卫视 8M1080",
+        "name": "山东卫视 8M1080 备线",
         "urls": [
           "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001099/index.m3u8"
         ]
@@ -779,7 +779,7 @@
         ]
       },
       {
-        "name": "贵州卫视 8M1080",
+        "name": "贵州卫视 8M1080 备线",
         "urls": [
           "http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004000/index.m3u8"
         ]

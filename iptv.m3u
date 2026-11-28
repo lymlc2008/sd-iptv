@@ -57,7 +57,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000314/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000339/index.m3u8
 #EXTINF:-1 group-title="地方频道",山东少儿 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000340/index.m3u8
-#EXTINF:-1 group-title="地方频道",山东文旅 8M1080
+#EXTINF:-1 group-title="地方频道",山东文旅 8M1080 备线
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000337/index.m3u8
 #EXTINF:-1 group-title="地方频道",山东生活 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000336/index.m3u8
@@ -87,7 +87,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001112/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001051/index.m3u8
 #EXTINF:-1 group-title="地方频道",兰陵综合 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001032/index.m3u8
-#EXTINF:-1 group-title="地方频道",兰陵综合 8M1080
+#EXTINF:-1 group-title="地方频道",兰陵综合 8M1080 备线
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001095/index.m3u8
 #EXTINF:-1 group-title="地方频道",单县综合 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001079/index.m3u8
@@ -215,7 +215,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000327/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000328/index.m3u8
 #EXTINF:-1 group-title="省级卫视",山东卫视 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000301/index.m3u8
-#EXTINF:-1 group-title="省级卫视",山东卫视 8M1080
+#EXTINF:-1 group-title="省级卫视",山东卫视 8M1080 备线
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00001099/index.m3u8
 #EXTINF:-1 group-title="省级卫视",广东卫视 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000307/index.m3u8
@@ -243,7 +243,7 @@ http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000324/index.m3u8
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000349/index.m3u8
 #EXTINF:-1 group-title="省级卫视",贵州卫视 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000329/index.m3u8
-#EXTINF:-1 group-title="省级卫视",贵州卫视 8M1080
+#EXTINF:-1 group-title="省级卫视",贵州卫视 8M1080 备线
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00004000/index.m3u8
 #EXTINF:-1 group-title="省级卫视",辽宁卫视 8M1080
 http://ucdn.sd.chinamobile.com:8089/00/SNM/CHANNEL00000326/index.m3u8
